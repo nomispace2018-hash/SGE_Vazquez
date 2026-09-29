@@ -1,3 +1,6 @@
+**Autora:** Mia Vázquez de Jesús
+**Data:** 29/09/2026 (Dimarts)
+
 **1\. Anàlisi legal i comercial** (Escollir una opció):
 
 - Tipus d’empresa:
