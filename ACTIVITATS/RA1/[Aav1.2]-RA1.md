@@ -14,7 +14,7 @@
   1. Gestió de Projectes i Tasques (ideal per a equips de desenvolupament).
   2. CRM i Gestió de Vendes.
   3. Comptabilitat, Facturació i Recursos Humans.
-* **Punt fort:** Elevada modularitat i escalabilitat basada en arquitectura de 3 capes; permet començar amb pocs mòduls i anar ampliant segons les necessitats de l'empresa.
+* **Punt fort:** Alta  modularitat i escalabilitat basada en l'arquitectura de 3 capes; permet començar amb pocs mòduls i anar ampliant segons les necessitats de l'empresa.
 * **Punt feble:** La versió Community té funcionalitats avançades bloquejades i el cost de la versió Enterprise augmenta en afegir molts usuaris i mòduls.
 
 ---
