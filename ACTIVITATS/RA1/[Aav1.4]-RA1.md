@@ -36,5 +36,9 @@ Ompliu aquesta taula amb els 5 punts anteriors:
 | Port 8069 lliure | LLiure | Sí |
 
 Si algun requisit **no** es compleix, indiqueu quina acció caldria fer per solucionar-ho (sense necessitat d'arribar a instal·lar-ho encara).
+<<<<<<< HEAD
 * **Python:** Tot i que el sistema detecta la drecera, cal descarregar-lo i instal·lar-ho, afegint-lo a les variables d'entorn durant la instal·lació.
+=======
+* **Python:** Tot i que el sistema detecta la drecera, cal descarregar-lo i instal·lar-ho, afegint-lo a les variables d'entorn durant la instal·lació.
+>>>>>>> ra1
 * **Instal·lació de PostgreSQL** Com que no està al sistema, cal descarregar l'instal·lador oficial de PostgreSQL, instal·lar-lo i crear un usuari amb la seva respectiva contrasenya per gestionar les BD de l'ERP.
