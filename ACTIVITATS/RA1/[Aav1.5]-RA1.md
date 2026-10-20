@@ -16,12 +16,14 @@ Redacteu un informe amb com a mínim **3 operacions** (les comprovacions fetes a
 * **Comanda/acció executada:** `netstat -ano | findstr 5432` i `netstat -ano | findstr 8069` a la PowerShell.
 * **Resultat obtingut:** La comanda no va retornar cap procés que estiguès actiu, el que em va confirmar que els dos ports estan completament lliures i es poden utilitzar.
 * **Data:** 13/10/2026
+![Python error](/SGE_2627/ACTIVITATS/img/RA1%20Ac1.5/ports.png)
 
 ### Operació 3: Verificació de l'espai lliure en disc
 * **Operació:** He comprovat la capacitat d'emmagatzematge disponible a la unitat principal (que es C:).
 * **Comanda/acció executada:** `Get-PSDrive C` a la consola de PowerShell.
 * **Resultat obtingut:** 80,44 GB lliures de capacitat al Disc C: (suficient per a la instal·lació).
 * **Data:** 13/10/2026
+![Python error](/SGE_2627/ACTIVITATS/img/RA1%20Ac1.5/getdrive.png)
 
 ## 2. Documentació d'una incidència
 
@@ -39,6 +41,7 @@ Documenteu **almenys una incidència** trobada durant les comprovacions de l'act
 * **Solució aplicada (o proposada):** 
   1. Descarreguem l'instal·lador oficial des de la web de Python.
   2. Executem l'instal·lador marcant obligatòriament la casella "Add python.exe to PATH" (afegir Python a les variables d'entorn automàticament) perquè Windows sàpiga on trobar-lo des de qualsevol terminal.
+![Python error](/SGE_2627/ACTIVITATS/img/RA1%20Ac1.5/python.png)
 
 ---
 
@@ -58,4 +61,5 @@ Durant les comprovacions prèvies de l'activitat 1.4 es van detectar dos requisi
   2. Executem l'instal·lador a Windows 10 configurant el port per defecte (`5432`).
   3. Creem l'usuari administrador (`postgres`) i li establim una contrasenya.
   4. Finalment, verifiquem que la ruta dels binaris de PostgreSQL (és a dir, la carpeta exacta on Windows té guardats els arxius principals que fan funcionar la base de dades, perquè així l'ordinador sàpiga on buscar-los i puguem fer servir el programa des de qualsevol finestra de comandes sense haver de buscar la ruta a mà) s'afegeix a les variables d'entorn del sistema per poder executar `psql` des de qualsevol terminal.
+![Python error](/SGE_2627/ACTIVITATS/img/RA1%20Ac1.5/psql.png)
 
