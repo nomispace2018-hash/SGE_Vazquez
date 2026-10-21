@@ -76,21 +76,21 @@
 
 ## 3. Recomanació i justificació per a TechNova S.L.
 
-Tenint en compte la diagnosi prèvia realitzada a TechNova S.L., el sistema recomanat per a la seva implantació és **Odoo**[cite: 3, 4]. Aquesta elecció es fonamenta en la combinació d'eficiència econòmica, integració total i escalabilitat[cite: 3, 4]:
+Tenint en compte la diagnosi prèvia realitzada a TechNova S.L., el sistema recomanat per a la seva implantació és **Odoo**. He fet a aquesta elecció basant-me en els l'eficiència economica, la integració total i l'escalabilitat.
 
 ### 1. Adaptació a la mida de l'empresa (45 empleats)
-TechNova és una petita empresa (PIME) de 45 treballadors en ple desenvolupament[cite: 3]. Optar per un gegant corporatiu com SAP o Salesforce suposaria introduir una eina sobredimensionada i massa complexa per a la seva estructura actual[cite: 4]. Odoo destaca per la seva arquitectura modular de 3 capes i la seva flexibilitat[cite: 4]: permet a l'empresa començar implantant només els mòduls essencials i anar afegint noves funcionalitats a mesura que l'equip creixi, sense haver de canviar de plataforma[cite: 4].
+TechNova és una petita empresa (PIME) de 45 treballadors en desenvolupament. Si haguessin d'optar per un corporatiu tan gran com  ho és SAP o Salesforce s'hauria introduir una eina sobredimensionada i massa complexa per a la etructura que tenen actualment. Odoo destaca per la seva arquitectura modular de 3 capes i la seva flexibilitat que permet a l'empresa començar implantant només els mòduls essencials i anar afegint noves funcionalitats a mesura que l'equip creixi, sense haver de canviar de plataforma.
 
 ### 2. Ajust al pressupost disponible (PIME)
-Com a PIME de serveis, TechNova no pot assumir l'alt cost de les llicències per usuari/mes de programaris propietaris privatius[cite: 1, 3, 4]. Odoo ofereix un model econòmic molt més sostenible[cite: 4]: permet fer servir la seva versió de codi obert (Community) sense cost de llicenciament, o bé optar per la versió Enterprise/SaaS amb unes tarifes per usuari molt més competitives i assequibles que la resta d'opcions del mercat[cite: 4].
+TechNova no pot assumir l'alt cost de les llicències per usuari/mes de programaris propietaris privats. En aquest cas, Odoo ofereix un model econòmic que permet fer servir la seva versió de codi obert (que és la Community) sense cost de llicenciament, o bé optar per la versió Enterprise/SaaS amb unes tarifes per usuari molt més assequibles que la resta d'opcions del mercat.
 
 ### 3. Coberta integral de les necessitats dels departaments
-Després d'estar considerant els diversos sistemes, he arribat a la següent conclusió.
+Després d'analitzar i considerar els tots sistemes proposats, he arribat a la següent conclusió.
 A diferència d'un CRM total (com ho són SuiteCRM o Salesforce) que deixaria fora les operacions internes, Odoo permet agrupar en un sol entorn de treball tots els departaments de TechNova que actualment utilitzen eines aïllades i no connectades. 
 
 Al ser una empresa petita (no supera els 50 treballadors) i no disposar d'un patrimoni elevat, no es poden permetre invertir una gran quantitat de diners en lliçències per usuaris, motiu pel qual questa es la millor opció, no només per ser de codi obert (gratuïta), però perquè també ofereix una gran personalització e incorporació de mòduls.
 
 * **Desenvolupament (25 treballadors):** Substitueix Trello pel mòdul de *Projectes*, permetent imputar hores i tasques directament connectades amb la facturació.
 * **Vendes (6 treballadors) i Màrqueting (5 treballadors):** Redirigeix els contactes de les campanyes cap al CRM i genera pressupostos de forma automatitzada.
-* **Administració (5 treballadors):** Connecta l'execució dels projectes amb la generació automàtica de factures i la comptabilitat, eliminant o evitant generar errors humans a través de l'introducció manual de les dades.
+* **Administració (5 treballadors):** Connecta l'execució dels projectes amb la generació automàtica de factures i la comptabilitat, eliminant o evitant generar errors humans al introduïr de forma manual les dades.
 * **Recursos Humans (4 treballadors):** Elimina els fulls d'Excel descentralitzats, permetent el control de les absències i vacances amb la planificació dels projectes i les nòmines.
