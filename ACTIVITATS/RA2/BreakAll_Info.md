@@ -1,6 +1,6 @@
 # BreakAll Workspace
 
-**BreakAll Workspace** serà una plataforma d'organització i productivitat que reunirà diferents eines en un mateix entorn. El seu objectiu no serà imposar una única manera d'organitzar la informació, sinó oferir components que els usuaris puguin combinar i configurar lliurement.
+**BreakAll Workspace** serà una plataforma d'organització i productivitat que reunirà diferents eines en un mateix entorn. El seu objectiu no serà imposar una única manera d'organitzar la informació, sinó oferir components que els usuaris puguin combinar i configurar lliurement. Aquesta idea sorgeix d'un projecte real meu.
 
 Les seves característiques principals seran les següents:
 
