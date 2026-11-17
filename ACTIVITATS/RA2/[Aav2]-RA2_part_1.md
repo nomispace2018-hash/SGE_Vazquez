@@ -21,7 +21,7 @@ La plataforma combinarà l'organització d'informació mitjançant pàgines, bas
 - **Sector d'activitat:** Pertany al sector tecnològic, concretament al desenvolupament de programari i als serveis digitals. La seva activitat principal serà el desenvolupament, el manteniment i la comercialització d'una plataforma SaaS (*Software as a Service*) accessible des del navegador web. Després d'un temps, també s'estudiarà oferir aplicacions d'escriptori. És, bàsicament, una plataforma d’organització inspirada en eines com Notion i Obsidian, però amb més opcions de personalització.
 <br></br>
 - **Serveis:** 
-La plataforma ofereix els següents serveis, si voleu saber més simplement [accediu aquí.](/ACTIVITATS/RA2/ACTIVITATS/BreakAll_Info.md) 
+La plataforma ofereix els següents serveis, si voleu saber més simplement [accediu aquí.](/ACTIVITATS/RA2/BreakAll_Info.md) 
 
 | Servei | Descripció |
 |---|---|
