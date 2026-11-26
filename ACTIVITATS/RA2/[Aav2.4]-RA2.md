@@ -22,7 +22,9 @@ docker compose version
 
 En aquest cas, he obtingut la versió **5.7.0 de Docker Compose**.
 
-Inicialment, quan he intentat consultar els contenidors amb `docker ps`, he rebut un error perquè Docker Desktop encara no estava en funcionament. Per solucionar-ho, he obert Docker Desktop i he esperat que s'iniciés correctament. Després he tornat a executar la comanda i ja he pogut consultar els contenidors sense problemes.
+Inicialment, quan he intentat consultar els contenidors amb `docker ps`, he rebut un error perquè Docker Desktop encara no estava en funcionament.
+![versions_docker_1](img/a24_1.png)
+Per solucionar-ho, he obert Docker Desktop i he esperat que s'iniciés correctament. Després he tornat a executar la comanda i ja he pogut consultar els contenidors sense problemes.
 
 ```powershell
 docker ps
@@ -31,7 +33,6 @@ docker ps
 
 En aquell moment no hi havia cap contenidor en execució, de manera que he pogut començar la nova instal·lació sense tenir altres contenidors actius que poguessin provocar conflictes.
 
-![versions_docker_1](img/a24_1.png)
 ![docker_funcionant_2](img/a24_2.png)
 
 
